@@ -30,19 +30,19 @@ window.LANTANA_NATAL = {
     },
     pool: {
       link: '', // vazio = WhatsApp (decisão de 09/12/2026)
-      mensagem: 'Olá! Vi no Natal Lantana o Pool de Enzimas (30 unidades) de R$ 124,90 por R$ 89,90 e quero fazer o pedido.'
+      mensagem: 'Olá! Vi no Natal Lantana o Pool de Enzimas (30 unidades) de R$ 124,90 por R$ 99,90 e quero fazer o pedido.'
     },
     detox: {
       link: '', // vazio = WhatsApp (decisão de 09/12/2026)
-      mensagem: 'Olá! Vi no Natal Lantana o Shot Detox de R$ 149,90 por R$ 89,90 e quero fazer o pedido.'
+      mensagem: 'Olá! Vi no Natal Lantana o Shot Detox de R$ 149,90 por R$ 119,90 e quero fazer o pedido.'
     },
     beauty: {
       link: '', // vazio = WhatsApp (decisão de 09/12/2026)
-      mensagem: 'Olá! Vi no Natal Lantana o Perfect Beauty Gummy Hialuronic (frutas vermelhas) de R$ 155,00 por R$ 99,90 e quero fazer o pedido.'
+      mensagem: 'Olá! Vi no Natal Lantana o Perfect Beauty Gummy Hialuronic (frutas vermelhas) de R$ 155,00 por R$ 129,90 e quero fazer o pedido.'
     },
     kit: {
       link: '', // vazio = WhatsApp (decisão de 09/12/2026)
-      mensagem: 'Olá! Vi no Natal Lantana o Kit Longevité (Espuma + GHK-Cu + PDRN) de R$ 337,00 por R$ 229,90 e quero fazer o pedido.'
+      mensagem: 'Olá! Vi no Natal Lantana o Kit Longevité (Espuma + GHK-Cu + PDRN) de R$ 337,00 por R$ 279,90 e quero fazer o pedido.'
     }
   }
 };
