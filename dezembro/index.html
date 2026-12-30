@@ -1,419 +1,622 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <!-- Segurança: a página só carrega os próprios arquivos. Liberados apenas o GA4 (Google)
-       e o painel de métricas (Cloudflare Workers), para quando forem ligados no config.js.
-       Se o painel ficar em outro endereço, inclua-o em connect-src. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.workers.dev; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Especial de Dezembro · Farmácia Lantana</title>
-  <meta name="claude:search" content="Landing page mensal da Farmácia Lantana, o especial de dezembro. Mostra seis produtos flutuando em azul-petróleo, com preço antigo riscado, janela de detalhes e botões de compra pelo WhatsApp. Página de oferta, vitrine de produtos, campanha de varejo.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ofertas de janeiro Lantana</title>
+<meta name="claude:search" content="Landing page de ofertas de verão de uma farmácia, com o tema Janeiro leve. Começa na praia com uma personagem 3D tomando água de coco e, ao rolar, mergulha do mar raso até o fundo do mar, com bolhas, peixes, medidor de profundidade e um baú de tesouro no final. Mostra seis suplementos com selo de desconto em forma de sol, preço de e por e botões de compra, além de checklist de verão interativo, a personagem mergulhando ao lado de uma conversa animada de WhatsApp, perguntas frequentes, uma garrafa com mensagem flutuante e rodapé com unidades e contatos.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Sora;src:url(assets/fonts/Sora-Light.ttf);font-weight:300;font-display:swap}
+@font-face{font-family:Sora;src:url(assets/fonts/Sora-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Sora;src:url(assets/fonts/Sora-SemiBold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Conso;src:url(assets/fonts/Conso-Regular.ttf);font-weight:400;font-display:swap}
 
-  <meta name="description" content="Especial de dezembro da Farmácia Lantana: Okralin, Santenergy, Pool de Enzimas, Shot Detox, Perfect Beauty Gummy Hialuronic e Kit Longevité com condição especial. Frete fixo de R$ 20 para todo o Brasil.">
-  <meta name="theme-color" content="#0a8790">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Especial de Dezembro · Farmácia Lantana">
-  <meta property="og:description" content="Seis favoritos da Lantana com preço especial em dezembro. Frete fixo de R$ 20 para todo o Brasil.">
-  <meta property="og:url" content="https://lantanaday.com.br/dezembro/">
-  <link rel="canonical" href="https://lantanaday.com.br/dezembro/">
-  <meta property="og:image" content="https://lantanaday.com.br/dezembro/assets/img/og-especial-dezembro.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Especial de dezembro da Lantana com Okralin, Perfect Beauty Gummy, Espuma Calmante e PDRN">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="assets/img/icone-lantana-vazado.png">
+:root{color-scheme:light;--areia:#fbf5ea;--ceu:#e6f6f8;--raso:#bdeef0;--raso2:#7fd3d8;--medio:#1597a1;--medio2:#0b6f7f;--fundo:#08506a;--abismo:#042a40;--tinta:#0d3b40;--coral:#ff6a4d;--sol:#ffc94a;--branco:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--abismo);color:var(--tinta);font:16px/1.55 Sora,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:Conso,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+section{position:relative;overflow:hidden}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px);position:relative;z-index:2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--coral);color:#fff;text-decoration:none;border:0;cursor:pointer;font:600 16px Sora,sans-serif;position:relative;overflow:hidden;box-shadow:0 10px 24px -10px #ff6a4d;transition:transform .2s;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff70 50%,transparent 70%);transform:translateX(-120%);animation:brilho 3.2s ease-in-out infinite}
+.btn.mar{background:var(--medio2);box-shadow:0 10px 24px -10px var(--medio2)}
+.btn.claro{background:#fff;color:var(--tinta);box-shadow:0 10px 30px -10px #ffc94a}
+@keyframes brilho{60%,100%{transform:translateX(120%)}}
 
-  <link rel="preload" href="assets/fonts/Sora-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="assets/fonts/Conso-LightItalic.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="assets/img/okralin-sm.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="css/styles.css?v=2">
-  <script src="js/boot.js?v=2"></script>
+/* topo */
+header{position:sticky;top:0;z-index:20;background:#fbf5eaee;backdrop-filter:blur(8px);border-bottom:1px solid #0d3b4012}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+header img{height:38px;width:auto}
+header .btn{min-height:44px;padding:0 20px;font-size:15px}
+.faixa{background:var(--medio);color:#fff;overflow:hidden;white-space:nowrap;font-size:15px}
+.faixa div{display:inline-flex;gap:40px;padding:10px 0;animation:corre 28s linear infinite}
+.faixa span::before{content:"☀";margin-right:40px;color:var(--sol)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* medidor de profundidade */
+.prof{position:fixed;left:16px;top:50%;z-index:15;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:#fff;font-size:13px;font-weight:600;pointer-events:none;transition:opacity .4s}
+.prof .tubo{width:8px;height:180px;border-radius:8px;background:#ffffff40;position:relative;overflow:hidden}
+.prof .nivel{position:absolute;left:0;right:0;top:0;height:0;background:linear-gradient(var(--sol),var(--coral));border-radius:8px}
+.prof b{background:var(--abismo);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.prof.na-praia{opacity:0}
+
+/* praia */
+.hero{background:var(--areia);min-height:min(56.25vw,860px);display:flex;align-items:center;padding:clamp(28px,4vw,56px) 0 clamp(100px,10vw,150px)}
+.cena{position:absolute;inset:0}
+.cena img{width:100%;height:100%;object-fit:cover;object-position:60% 45%}
+.cena::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fbf5eaf5 0%,#fbf5eae0 30%,#fbf5ea80 44%,#fbf5ea00 56%)}
+.hero .wrap{width:100%}
+.texto{max-width:540px}
+.hero .balao{left:min(77%,calc(100% - 280px));right:auto;top:20%;z-index:1;border-radius:22px 22px 22px 6px}
+.hero .balao::after{right:auto;left:-14px;bottom:18px;border:12px solid transparent;border-right:16px solid #fff;border-left:0}
+.hero .sol{right:-70px;top:-80px}
+.selo{display:inline-block;background:var(--sol);color:var(--tinta);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(38px,4.6vw,58px);margin:18px 0 16px}
+.hero p.sub{font-size:clamp(16px,1.4vw,18px);max-width:34em;margin:0 0 26px}
+.hero small{display:block;font-size:13px;margin-top:16px;opacity:.75;max-width:30em}
+.balao{position:absolute;left:-14px;top:-18px;max-width:250px;background:#fff;border-radius:22px;padding:14px 18px;font-size:15px;line-height:1.4;box-shadow:0 14px 30px -14px #0d3b4060;animation:flutua 4s ease-in-out infinite}
+.balao b{color:var(--medio)}
+.balao::after{content:"";position:absolute;right:28px;bottom:-12px;border:14px solid transparent;border-top-color:#fff;border-bottom:0}
+.sol{position:absolute;z-index:1;right:4vw;top:-60px;width:220px;height:220px;animation:gira 40s linear infinite;pointer-events:none}
+.mergulhe{position:absolute;left:50%;bottom:34px;z-index:3;transform:translateX(-50%);color:var(--tinta);font-size:14px;font-weight:600;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:2px;animation:desce 2s ease-in-out infinite}
+@keyframes desce{50%{transform:translate(-50%,6px)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes flutua{50%{transform:translateY(-8px)}}
+.ondas{position:absolute;left:0;right:0;bottom:-1px;height:90px;pointer-events:none;z-index:1}
+.ondas svg{position:absolute;bottom:0;width:200%;height:100%}
+.ondas .o1{animation:onda 14s linear infinite;fill:var(--raso2);opacity:.5}
+.ondas .o2{animation:onda 9s linear infinite reverse;fill:var(--raso)}
+@keyframes onda{to{transform:translateX(-50%)}}
+.entra{animation:entra .9s cubic-bezier(.2,.8,.2,1) both}
+.entra.d2{animation-delay:.15s}.entra.d3{animation-delay:.3s}
+@keyframes entra{from{transform:translateY(24px);opacity:0}}
+
+/* mar: bolhas, luz e peixes */
+.bolhas{position:absolute;inset:0;pointer-events:none;z-index:1}
+.bolhas i{position:absolute;bottom:-30px;border-radius:50%;border:2px solid #ffffff90;background:radial-gradient(circle at 30% 30%,#ffffffb0 0 15%,#ffffff20 40%,transparent 70%);animation:sobe linear infinite}
+@keyframes sobe{0%{transform:translate(0,0)}50%{transform:translate(14px,-55vh)}100%{transform:translate(-6px,-110vh);opacity:0}}
+.luz{position:absolute;inset:-10% 0 auto;height:70%;pointer-events:none;z-index:1;background:repeating-linear-gradient(100deg,transparent 0 60px,#ffffff22 60px 90px,transparent 90px 170px);-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent);animation:luz 9s ease-in-out infinite alternate}
+@keyframes luz{from{transform:translateX(-40px) skewX(-6deg);opacity:.7}to{transform:translateX(40px) skewX(6deg);opacity:1}}
+.peixe{position:absolute;z-index:1;pointer-events:none;animation:nada linear infinite}
+.peixe.volta{animation-name:nadavolta}
+@keyframes nada{from{left:-120px}to{left:calc(100% + 120px)}}
+@keyframes nadavolta{from{left:calc(100% + 120px)}to{left:-120px}}
+.peixe svg{display:block;animation:rebola .6s ease-in-out infinite alternate}
+@keyframes rebola{to{transform:translateY(5px) rotate(3deg)}}
+
+/* vitrine (mar raso) */
+.vitrine{background:linear-gradient(180deg,var(--raso),var(--raso2) 55%,var(--medio));padding:clamp(40px,6vw,80px) 0 clamp(60px,8vw,110px)}
+.tit{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:28px}
+.tit h2{font-size:clamp(32px,4vw,48px)}
+.tit p{margin:0;max-width:30em}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 44px -28px #04405690;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 34px 54px -30px #044056}
+.palco{position:relative;height:320px;background:var(--c);display:grid;place-items:center;overflow:hidden;padding:24px 0 30px}
+.palco::before{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:#ffffff60;top:40px}
+.palco img{position:relative;max-height:250px;max-width:70%;width:auto;filter:drop-shadow(0 18px 18px #0003);animation:boia 5s ease-in-out infinite;animation-delay:var(--d)}
+.palco .sombra{position:absolute;bottom:20px;width:130px;height:14px;border-radius:50%;background:#0002;animation:sombra 5s ease-in-out infinite;animation-delay:var(--d)}
+.kitfotos{position:relative;display:flex;align-items:flex-end;animation:boia 5s ease-in-out infinite}
+.kitfotos img{animation:none;max-width:none}
+@keyframes boia{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+@keyframes sombra{50%{transform:scale(.8);opacity:.6}}
+
+/* selo de sol */
+.pct{position:absolute;right:6px;top:6px;width:110px;height:110px;z-index:2}
+.pct svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 14s linear infinite}
+.pct span{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;font:600 22px/1 Sora,sans-serif;animation:pulsa 2.4s ease-in-out infinite}
+.pct small{font-size:13px;font-weight:600;letter-spacing:.02em;margin-top:3px}
+@keyframes pulsa{50%{transform:scale(1.08)}}
+.novo{position:absolute;left:16px;top:18px;background:var(--tinta);color:#fff;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;z-index:2}
+.info{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.info .nome{font-size:14px;font-weight:600;color:var(--medio2)}
+.info h3{font-size:26px;margin:6px 0 10px}
+.info p{margin:0 0 10px;font-size:15px}
+.det{font-size:14px;opacity:.7}
+.aviso{font-size:13px;background:#fff4dc;border-radius:12px;padding:8px 12px;margin:4px 0 12px}
+.preco{margin-top:auto;padding-top:12px}
+.de{font-size:14px;opacity:.65}
+.por{font:600 36px/1.1 Sora,sans-serif}
+.por span{font-size:18px}
+.parc{font-size:14px;margin-bottom:14px}
+.card .btn{width:100%}
+
+/* checklist Dra. Kamy (meia-água) */
+.kamy{background:linear-gradient(180deg,var(--medio),var(--medio2));color:#fff}
+.kamy .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(40px,6vw,80px)}
+.kamy figure{margin:0;position:relative;max-width:440px}
+.kamy figure img{border-radius:28px;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;width:100%;box-shadow:0 30px 50px -30px #021a28}
+.kamy figcaption{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--tinta);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+.kamy h2{font-size:clamp(32px,4vw,48px)}
+.kamy p{max-width:32em}
+.lista{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.lista li{display:flex;align-items:center;gap:14px;background:#ffffff1f;border-radius:18px;padding:12px 16px;font-size:17px}
+.ck{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;font-weight:600}
+.lista li.ok .ck{background:var(--sol);border-color:var(--sol);color:var(--tinta)}
+.lista li.ok .ck::before{content:"✓"}
+.lista li.ultimo{background:#fff;color:var(--tinta)}
+.lista li.ultimo .ck{border-color:var(--coral)}
+.lista button{margin-left:auto;min-height:44px;padding:0 18px;font-size:15px}
+.confete{position:fixed;width:10px;height:14px;top:0;left:0;pointer-events:none;z-index:50;border-radius:2px}
+
+/* ajuda + faq (mar fundo) */
+.fundo{background:linear-gradient(180deg,var(--medio2),var(--fundo));color:#fff;padding:clamp(40px,6vw,72px) 0}
+.duvida{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-bottom:clamp(48px,7vw,90px)}
+.mergulho{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:32px;box-shadow:0 30px 60px -30px #021a28;animation:flutua 6s ease-in-out infinite}
+.conversa h2{font-size:clamp(32px,4vw,48px);margin-bottom:10px}
+.conversa>p{margin:0 0 24px;max-width:30em;color:#dcf1f4}
+.chat{background:#fff;color:var(--tinta);border-radius:28px;overflow:hidden;box-shadow:0 30px 50px -30px #021a28;max-width:460px}
+.chattopo{display:flex;align-items:center;gap:12px;padding:14px 18px;background:var(--medio2);color:#fff}
+.chattopo img{width:46px;height:46px;border-radius:50%;border:2px solid #fff}
+.chattopo b{display:block;font-size:15px}
+.chattopo span{font-size:13px;opacity:.85}
+.chattopo span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#25d366;margin-right:6px;animation:pulsa 1.6s infinite}
+.msgs{padding:18px;background:#eef8f8;display:grid;gap:10px;justify-items:start}
+.msg{margin:0;background:#fff;border-radius:4px 18px 18px 18px;padding:10px 14px;font-size:15px;max-width:85%;box-shadow:0 4px 10px -6px #0d3b4040}
+.chat.espera .msg{opacity:0;transform:translateY(8px) scale(.95)}
+.chat.ver .msg{animation:chega .5s cubic-bezier(.3,1.4,.5,1) both}
+.chat.ver .m1{animation-delay:.9s}.chat.ver .m2{animation-delay:2.4s}
+@keyframes chega{from{opacity:0;transform:translateY(8px) scale(.95)}}
+.digita{display:flex;gap:4px;background:#fff;border-radius:18px;padding:12px 14px}
+.digita i{width:7px;height:7px;border-radius:50%;background:#9bb;animation:pula 1.2s infinite}
+.digita i:nth-child(2){animation-delay:.15s}.digita i:nth-child(3){animation-delay:.3s}
+@keyframes pula{30%{transform:translateY(-5px);background:var(--medio)}}
+.escreve{display:flex;align-items:center;gap:12px;margin:12px;padding:6px 6px 6px 18px;min-height:56px;border:2px solid #25d366;border-radius:999px;text-decoration:none;font-weight:600;color:var(--tinta);transition:background .2s}
+.escreve:hover{background:#25d36614}
+.escreve span{flex:1}
+.escreve b{flex:none;width:44px;height:44px;border-radius:50%;background:#25d366;display:grid;place-items:center;animation:pulsa 2s infinite}
+.escreve svg{width:20px;height:20px;fill:#fff}
+
+/* garrafa com mensagem (WhatsApp flutuante) */
+.garrafa{position:fixed;right:14px;bottom:10px;z-index:30;display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--tinta)}
+.garrafa svg{width:76px;height:130px;animation:boiando 3.2s ease-in-out infinite;transform-origin:50% 80%}
+@keyframes boiando{0%,100%{transform:rotate(-14deg) translateY(0)}50%{transform:rotate(10deg) translateY(-8px)}}
+.garrafa span{background:#fff;border-radius:16px 16px 4px 16px;padding:10px 14px;font-size:14px;font-weight:600;box-shadow:0 10px 24px -10px #0d3b4070;max-width:0;opacity:0;overflow:hidden;white-space:nowrap;transition:max-width .5s,opacity .4s,padding .5s;padding-inline:0}
+.garrafa:hover span,.garrafa.conta span{max-width:300px;opacity:1;padding-inline:14px}
+.faq h2{font-size:clamp(32px,4vw,48px);text-align:center;margin-bottom:28px}
+.bolhasfaq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.bolhasfaq article{position:relative;background:linear-gradient(160deg,#ffffff26,#ffffff0d);border:1px solid #ffffff40;border-radius:28px;padding:24px 22px 26px;animation:flutua 6s ease-in-out infinite}
+.bolhasfaq article:nth-child(2){animation-delay:-1.5s}.bolhasfaq article:nth-child(3){animation-delay:-3s}.bolhasfaq article:nth-child(4){animation-delay:-4.5s}
+.bolhasfaq article::before{content:"";position:absolute;right:18px;top:16px;width:18px;height:10px;border-radius:50%;background:#ffffff50;transform:rotate(-30deg)}
+.ico{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--sol);margin-bottom:16px}
+.ico svg{width:26px;height:26px;fill:none;stroke:var(--tinta);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bolhasfaq h3{font:600 18px/1.3 Sora,sans-serif;margin-bottom:8px}
+.bolhasfaq p{margin:0;color:#dcf1f4;font-size:15px}
+@media(max-width:960px){.bolhasfaq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.bolhasfaq{grid-template-columns:minmax(0,1fr)}}
+
+/* fundo do mar: tesouro */
+.final{background:linear-gradient(180deg,var(--fundo),var(--abismo) 70%);color:#fff;text-align:center;padding:clamp(56px,8vw,96px) 0 0}
+.final h2{font-size:clamp(36px,5vw,60px);margin-bottom:14px}
+.final p{margin:0 0 26px;font-size:18px;color:#d6eef1}
+.leito{position:relative;height:260px;margin-top:20px}
+.leito .areia{position:absolute;left:0;right:0;bottom:0;width:100%;height:120px}
+.bau{position:absolute;left:50%;bottom:34px;width:280px;margin-left:-140px;z-index:2}
+.bau .tampa{transform-origin:60px 100px;animation:abre 4s ease-in-out infinite}
+@keyframes abre{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
+.pisca{transform-box:fill-box;transform-origin:center;animation:pisca 2.2s ease-in-out infinite}
+.pisca.p2{animation-delay:-.6s}.pisca.p3{animation-delay:-1.2s}.pisca.p4{animation-delay:-1.7s}
+@keyframes pisca{0%,100%{transform:scale(.2);opacity:0}50%{transform:scale(1);opacity:1}}
+.brilhob{position:absolute;left:50%;bottom:90px;width:260px;height:260px;margin-left:-130px;border-radius:50%;background:radial-gradient(#ffc94a90,#ffc94a00 65%);animation:pulsa 4s ease-in-out infinite}
+.alga{position:absolute;bottom:60px;width:40px;transform-origin:bottom center;animation:alga 4s ease-in-out infinite alternate}
+@keyframes alga{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+
+footer{background:#e9d6ae;color:var(--tinta);font-size:14px;padding:4px 0 110px}
+.rtopo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-bottom:22px;border-bottom:1px solid #0d3b4026}
+.rtopo img{height:44px;width:auto}
+.rtopo nav{display:flex;flex-wrap:wrap;gap:22px}
+.rtopo nav a{text-decoration:none;border-bottom:1px solid #0d3b4060;padding-bottom:2px;font-size:15px}
+.rcols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:28px 40px;padding:28px 0 8px}
+footer h4{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--medio2)}
+footer p{margin:0 0 12px;line-height:1.6}
+footer small{font-size:13px;opacity:.7}
+footer a{text-decoration:none}
+.iso{display:flex;gap:8px;align-items:flex-start}
+.iso svg{flex:none;width:18px;height:18px;margin-top:2px;fill:none;stroke:var(--medio2);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.legal{font-size:13px;opacity:.75;max-width:80em;margin-top:12px}
+@media(max-width:760px){.rcols{grid-template-columns:minmax(0,1fr)}}
+
+
+@media(max-width:960px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+ .hero .wrap,.kamy .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero{display:block;min-height:0;padding:0 0 110px}
+ .cena{position:relative;aspect-ratio:4/3.4}
+ .cena img{object-position:72% 50%}
+ .cena::after{background:linear-gradient(180deg,#fbf5ea00 70%,var(--areia))}
+ .hero .balao{right:auto;left:10px;top:10px;max-width:158px;font-size:13px;line-height:1.3;padding:8px 11px;border-radius:16px}
+ .hero .balao::after{left:auto;right:18px;bottom:-9px;border:10px solid transparent;border-top-color:#fff;border-bottom:0}
+ .garrafa{right:4px;bottom:4px}
+ .garrafa svg{width:42px;height:72px}
+ .sol{display:none}
+ .grade{grid-template-columns:minmax(0,1fr)}
+ .duvida{grid-template-columns:minmax(0,1fr)}.mergulho{max-width:360px;aspect-ratio:1/1}
+ .garrafa span{display:none}
+ .kamy figure{max-width:360px}
+ header .btn{display:none}
+ .prof{left:auto;right:12px;top:auto;bottom:90px;transform:none}.prof .tubo{height:90px}
+ .mergulhe{display:none}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.bolhas,.peixe{display:none}}
+</style>
 </head>
 <body>
-<a class="skip" href="#ofertas">Pular para as ofertas</a>
 
-<header class="topbar" id="topbar">
-  <div class="topbar__in">
-    <a class="topbar__logo" href="#topo" aria-label="Farmácia Lantana, voltar ao início">
-      <img src="assets/img/logo-lantana-claro.png" alt="Lantana Saúde Personalizada" width="720" height="238">
-    </a>
-    <nav class="topbar__nav" aria-label="Seções da página">
-      <a href="#ofertas">Ofertas</a>
-      <a href="#kit-longevite">Kit Longevité</a>
-      <a href="#frete">Frete</a>
-    </nav>
-    <a class="btn btn--line btn--sm" href="#ofertas" data-track="cta" data-item="topo-ver-ofertas">Ver ofertas</a>
+<header><div class="wrap">
+ <img src="assets/img/logo-lantana-escuro.png" alt="Lantana Saúde Personalizada" width="911" height="299">
+ <a class="btn" href="#ofertas">Ver ofertas</a>
+</div></header>
+
+<div class="faixa" aria-hidden="true"><div id="faixa"></div></div>
+
+<div class="prof na-praia" id="prof" aria-hidden="true"><div class="tubo"><div class="nivel" id="nivel"></div></div><b id="metros">0 m</b></div>
+
+<section class="hero">
+ <svg class="sol" viewBox="0 0 200 200" aria-hidden="true"><g fill="#ffc94a"><circle cx="100" cy="100" r="46"/><g id="raios"></g></g></svg>
+ <div class="cena">
+  <img src="assets/img/kamy-praia.webp" alt="Dra. Kamy em 3D numa espreguiçadeira na praia, de chapéu, tomando água de coco" width="1800" height="1013">
+  <div class="balao">Chapéu, água de coco e <b>as ofertas de janeiro</b> abertas. Meu verão já começou!</div>
+ </div>
+ <div class="wrap">
+  <div class="texto">
+   <span class="selo entra">Ofertas de janeiro</span>
+   <h1 class="entra d2">Janeiro leve: seu ritmo de verão começa aqui</h1>
+   <p class="sub entra d2">Entre a praia, o treino e a volta à rotina, escolha o que combina com o seu verão. São seis produtos com preço especial neste mês.</p>
+   <div class="entra d3">
+    <a class="btn" href="#ofertas">Ver ofertas</a>
+    <small>Ofertas válidas até <span class="val"></span> ou enquanto durarem os estoques. Em até 6x sem juros no cartão ou no Pix.</small>
+   </div>
   </div>
-</header>
+ </div>
+ <a class="mergulhe" href="#ofertas">Role para mergulhar<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></a>
+ <div class="ondas" aria-hidden="true">
+  <svg class="o1" viewBox="0 0 2400 90" preserveAspectRatio="none"><path d="M0 40 Q150 0 300 40 T600 40 T900 40 T1200 40 T1500 40 T1800 40 T2100 40 T2400 40 V90 H0Z"/></svg>
+  <svg class="o2" viewBox="0 0 2400 90" preserveAspectRatio="none"><path d="M0 60 Q150 25 300 60 T600 60 T900 60 T1200 60 T1500 60 T1800 60 T2100 60 T2400 60 V90 H0Z"/></svg>
+ </div>
+</section>
 
-<main id="topo">
-
-  <!-- ================= 01 · HERO · A CASCATA ================= -->
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero__light" aria-hidden="true"></div>
-
-    <div class="hero__in">
-      <div class="hero__copy">
-        <p class="hero__edition" data-in style="--i:0">
-          <b>Farmácia Lantana</b><i aria-hidden="true"></i><span>Seleção do mês</span>
-        </p>
-        <h1 class="hero__title" id="hero-title">
-          <span class="mask"><span class="hero__h" data-in style="--i:1">Especial</span></span>
-          <span class="mask"><em class="hero__h hero__h--em" data-in style="--i:2">de dezembro.</em></span>
-        </h1>
-        <p class="hero__lead" data-in style="--i:3">Uma seleção da Lantana com preço especial neste mês. Escolha o seu e fale com a gente.</p>
-        <div class="hero__ctas" data-in style="--i:4">
-          <a class="btn btn--white" href="#ofertas" data-track="cta" data-item="hero-ver-ofertas">Ver as ofertas <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-          <a class="btn btn--line" data-wa="geral" data-track="cta" data-item="hero-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg><span><span class="hide-sm">Comprar pelo&nbsp;</span>WhatsApp</span></a>
-        </div>
-        <div class="hero__meta" data-in style="--i:5">
-                    <ul class="lines" aria-label="Linhas em oferta">
-            <li><span class="dot dot--manip"></span>Manipulados</li>
-            <li><span class="dot dot--nutri"></span>Nutrition</li>
-            <li><span class="dot dot--longe"></span>Longevité</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Produtos em cascata (decorativos; cada um leva à sua oferta) -->
-      <div class="cascade" id="cascade" aria-hidden="true">
-        <a class="cascade__item" href="#okralin" tabindex="-1" data-track="produto" data-item="okralin" data-origem="hero" data-k=".95"><span class="cascade__float"><img src="assets/img/okralin-sm.webp" alt="" width="242" height="436" fetchpriority="high"></span></a>
-        <a class="cascade__item" href="#perfect-beauty" tabindex="-1" data-track="produto" data-item="perfect-beauty" data-origem="hero" data-k=".92"><span class="cascade__float"><img src="assets/img/perfect-beauty-sm.webp" alt="" width="236" height="412" fetchpriority="high"></span></a>
-        <a class="cascade__item" href="#kit-longevite" tabindex="-1" data-track="produto" data-item="kit-longevite" data-origem="hero" data-k=".92"><span class="cascade__float"><img src="assets/img/pdrn-sm.webp" alt="" width="207" height="480"></span></a>
-        <a class="cascade__item" href="#pool-de-enzimas" tabindex="-1" data-track="produto" data-item="pool-enzimas" data-origem="hero" data-k=".95"><span class="cascade__float"><img src="assets/img/pool-enzimas-sm.webp" alt="" width="244" height="436"></span></a>
-        <a class="cascade__item" href="#shot-detox" tabindex="-1" data-track="produto" data-item="shot-detox" data-origem="hero" data-k=".86"><span class="cascade__float"><img src="assets/img/shot-detox-sm.webp" alt="" width="341" height="447"></span></a>
-        <a class="cascade__item" href="#kit-longevite" tabindex="-1" data-track="produto" data-item="kit-longevite" data-origem="hero" data-k="1.3"><span class="cascade__float"><img src="assets/img/espuma-sm.webp" alt="" width="111" height="480"></span></a>
-        <a class="cascade__item" href="#santenergy" tabindex="-1" data-track="produto" data-item="santenergy-15" data-origem="hero" data-k=".6"><span class="cascade__float"><img src="assets/img/santenergy-15-sm.webp" alt="" width="498" height="307"></span></a>
-        <a class="cascade__item" href="#kit-longevite" tabindex="-1" data-track="produto" data-item="kit-longevite" data-origem="hero" data-k=".9"><span class="cascade__float"><img src="assets/img/ghkcu-sm.webp" alt="" width="191" height="449"></span></a>
-      </div>
-    </div>
-
-    <a class="hero__scroll" href="#ofertas" aria-label="Rolar até as ofertas"><span></span></a>
-  </section>
-
-  <!-- ================= 02 · VITRINE ================= -->
-  <!-- ================= 15% em manipulados acima de R$ 200 (destaque) ================= -->
-  <section class="promo15" aria-labelledby="promo15-title">
-    <div class="promo15__in" data-reveal>
-      <p class="promo15__num" aria-hidden="true">+15%</p>
-      <div class="promo15__txt">
-        <h2 class="promo15__t" id="promo15-title"><span class="sr-only">15% </span>de desconto em <b>manipulados</b> nas compras acima de R$&nbsp;200</h2>
-        <p class="promo15__s">Especial de dezembro</p>
-      </div>
-      <a class="btn btn--white promo15__btn" data-wa="geral" data-track="cta" data-item="faixa-15-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059">Montar meu pedido <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-    </div>
-  </section>
-
-  <section class="offers" id="ofertas" aria-labelledby="ofertas-title">
-    <header class="offers__head">
-      <p class="kicker" data-reveal><span class="dot dot--manip"></span>Especial de dezembro</p>
-      <h2 id="ofertas-title" data-reveal>Seis favoritos.<br><em>Preço especial.</em></h2>
-      <p class="offers__lead" data-reveal>A seleção da Lantana para dezembro. Toque no produto para ver de perto.</p>
-    </header>
-
-    <div class="offers__grid">
-
-      <!-- 01 · Okralin -->
-      <article class="offer offer--okralin" id="okralin" data-reveal aria-labelledby="okralin-nome">
-        <button class="stage stage--manip" type="button" data-zoom="okralin" data-track="produto" data-item="okralin" data-origem="vitrine" aria-label="Ver Okralin de perto">
-          <span class="stage__num" aria-hidden="true">01</span>
-          <img class="stage__img" src="assets/img/okralin-sm.webp" srcset="assets/img/okralin-sm.webp 242w, assets/img/okralin.webp 484w" sizes="(min-width: 960px) 18vw, 44vw" alt="Frasco de Okralin 600 mg, 30 doses, Lantana Saúde Personalizada" width="242" height="436" loading="lazy">
-          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
-        </button>
-        <div class="offer__info">
-          <p class="tag"><span class="dot dot--manip"></span>Manipulados</p>
-          <h3 class="offer__name" id="okralin-nome">Okralin</h3>
-          <p class="offer__spec">600 mg · 30 cápsulas</p>
-          <p class="offer__desc">Extrato de quiabo que ajuda no equilíbrio da glicemia e na saciedade.</p>
-          <button class="more" type="button" data-zoom="okralin" data-track="produto" data-item="okralin" data-origem="saiba-mais">Saiba mais sobre o produto</button>
-          <div class="deal"><p class="deal__de">de <s>R$&nbsp;126,90</s></p><p class="price" data-por="okralin" aria-label="por R$ 98,90"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">98</span><span class="price__cents">,90</span></p></div>
-          <a class="btn btn--teal" data-produto="okralin" data-track="compra" data-item="okralin" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-        </div>
-      </article>
-
-      <!-- 02 · Santenergy (duas quantidades) -->
-      <article class="offer offer--santenergy" id="santenergy" data-reveal aria-labelledby="santenergy-nome">
-        <div class="offer__head">
-          <p class="tag"><span class="dot dot--manip"></span>Manipulados · <span class="offer__num">02</span></p>
-          <h3 class="offer__name" id="santenergy-nome">Santenergy</h3>
-          <p class="offer__desc">Bebida energética em sachê para mais energia e disposição.</p>
-          <button class="more" type="button" data-zoom="santenergy-15" data-track="produto" data-item="santenergy-15" data-origem="saiba-mais">Saiba mais sobre o produto</button>
-        </div>
-        <div class="duo duo--solo">
-          <div class="duo__opt">
-            <button class="stage stage--manip stage--wide" type="button" data-zoom="santenergy-15" data-track="produto" data-item="santenergy-15" data-origem="vitrine" aria-label="Ver Santenergy 15 unidades de perto">
-              <span class="stage__qty" aria-hidden="true">15</span>
-              <img class="stage__img" src="assets/img/santenergy-15-sm.webp" srcset="assets/img/santenergy-15-sm.webp 498w, assets/img/santenergy-15.webp 997w" sizes="(min-width: 960px) 24vw, 80vw" alt="Sachês Sant Energy Drink, embalagem com 15 sachês" width="498" height="307" loading="lazy">
-            </button>
-            <p class="duo__qty"><b>15</b> sachês</p>
-            <div class="deal"><p class="deal__de">de <s>R$&nbsp;181,90</s></p><p class="price" data-por="santenergy-15" aria-label="por R$ 149,90"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">149</span><span class="price__cents">,90</span></p></div>
-            <a class="btn btn--teal" data-produto="santenergy-15" data-track="compra" data-item="santenergy-15" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 03 · Pool de Enzimas -->
-      <article class="offer offer--pool" id="pool-de-enzimas" data-reveal aria-labelledby="pool-nome">
-        <button class="stage stage--manip-deep" type="button" data-zoom="pool-enzimas" data-track="produto" data-item="pool-enzimas" data-origem="vitrine" aria-label="Ver Pool de Enzimas de perto">
-          <span class="stage__num" aria-hidden="true">03</span>
-          <img class="stage__img" src="assets/img/pool-enzimas-sm.webp" srcset="assets/img/pool-enzimas-sm.webp 244w, assets/img/pool-enzimas.webp 488w" sizes="(min-width: 960px) 16vw, 44vw" alt="Frasco de Pool de Enzimas Digestivas, 30 doses, Lantana Saúde Personalizada" width="244" height="436" loading="lazy">
-          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
-        </button>
-        <div class="offer__info">
-          <p class="tag"><span class="dot dot--manip"></span>Manipulados</p>
-          <h3 class="offer__name" id="pool-nome">Pool de Enzimas</h3>
-          <p class="offer__spec">Digestivas · 30 unidades</p>
-          <p class="offer__desc">Enzimas digestivas para mais leveza depois das refeições.</p>
-          <button class="more" type="button" data-zoom="pool-enzimas" data-track="produto" data-item="pool-enzimas" data-origem="saiba-mais">Saiba mais sobre o produto</button>
-          <div class="deal"><p class="deal__de">de <s>R$&nbsp;124,90</s></p><p class="price" data-por="pool-enzimas" aria-label="por R$ 99,90"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">99</span><span class="price__cents">,90</span></p></div>
-          <a class="btn btn--teal" data-produto="pool-enzimas" data-track="compra" data-item="pool-enzimas" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-        </div>
-      </article>
-
-      <!-- 04 · Shot Detox -->
-      <article class="offer offer--detox offer--row" id="shot-detox" data-reveal aria-labelledby="detox-nome">
-        <button class="stage stage--nutri" type="button" data-zoom="shot-detox" data-track="produto" data-item="shot-detox" data-origem="vitrine" aria-label="Ver Shot Detox de perto">
-          <span class="stage__num" aria-hidden="true">04</span>
-          <img class="stage__img" src="assets/img/shot-detox-sm.webp" srcset="assets/img/shot-detox-sm.webp 341w, assets/img/shot-detox.webp 683w" sizes="(min-width: 960px) 22vw, 60vw" alt="Pote de Shot Detox Green Lanfit, Lantana Nutrition" width="341" height="447" loading="lazy">
-          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
-        </button>
-        <div class="offer__info">
-          <p class="tag"><span class="dot dot--nutri"></span>Lantana Nutrition</p>
-          <h3 class="offer__name" id="detox-nome">Shot Detox</h3>
-          <p class="offer__spec">Green Lanfit · sabor abacaxi com hortelã</p>
-          <p class="offer__desc">Shot verde em pó, prático para começar o dia cuidando de você.</p>
-          <button class="more" type="button" data-zoom="shot-detox" data-track="produto" data-item="shot-detox" data-origem="saiba-mais">Saiba mais sobre o produto</button>
-          <div class="deal"><p class="deal__de">de <s>R$&nbsp;149,90</s></p><p class="price" data-por="shot-detox" aria-label="por R$ 119,90"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">119</span><span class="price__cents">,90</span></p></div>
-          <a class="btn btn--teal" data-produto="shot-detox" data-track="compra" data-item="shot-detox" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-        </div>
-      </article>
-
-      <!-- 05 · Perfect Beauty Gummy Hialuronic -->
-      <article class="offer offer--beauty offer--row offer--rev" id="perfect-beauty" data-reveal aria-labelledby="beauty-nome">
-        <button class="stage stage--nutri-soft" type="button" data-zoom="perfect-beauty" data-track="produto" data-item="perfect-beauty" data-origem="vitrine" aria-label="Ver Perfect Beauty Gummy Hialuronic de perto">
-          <span class="stage__num" aria-hidden="true">05</span>
-          <img class="stage__img" src="assets/img/perfect-beauty-sm.webp" srcset="assets/img/perfect-beauty-sm.webp 236w, assets/img/perfect-beauty.webp 473w" sizes="(min-width: 960px) 18vw, 50vw" alt="Pote de Perfect Beauty Gummy Hyaluronic sabor frutas vermelhas, Lantana Nutrition" width="236" height="412" loading="lazy">
-          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
-        </button>
-        <div class="offer__info">
-          <p class="tag"><span class="dot dot--nutri"></span>Lantana Nutrition</p>
-          <h3 class="offer__name" id="beauty-nome">Perfect Beauty Gummy <span>Hialuronic</span></h3>
-          <p class="offer__spec">Sabor frutas vermelhas · 30 gomas</p>
-          <p class="offer__desc">Gomas com ácido hialurônico para pele, cabelos e unhas.</p>
-          <button class="more" type="button" data-zoom="perfect-beauty" data-track="produto" data-item="perfect-beauty" data-origem="saiba-mais">Saiba mais sobre o produto</button>
-          <div class="deal"><p class="deal__de">de <s>R$&nbsp;155,00</s></p><p class="price" data-por="perfect-beauty" aria-label="por R$ 129,90"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">129</span><span class="price__cents">,90</span></p></div>
-          <a class="btn btn--teal" data-produto="perfect-beauty" data-track="compra" data-item="perfect-beauty" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-        </div>
-      </article>
-
-      <!-- Respiro editorial -->
-      <aside class="note" data-reveal aria-label="Sobre a seleção">
-        <img src="assets/img/icone-lantana-vazado.png" alt="" width="1080" height="1080" loading="lazy">
-        <p>Fórmulas manipuladas, nutrição e dermocosmética.<em> Escolhidos pela equipe Lantana para cuidar de você.</em></p>
-      </aside>
-
-      <!-- 06 · Kit Longevité (faixa de destaque) -->
-      <article class="offer offer--kit" id="kit-longevite" data-reveal aria-labelledby="kit-nome">
-        <button class="kit__stage" type="button" data-zoom="kit-longevite" data-track="produto" data-item="kit-longevite" data-origem="vitrine" aria-label="Ver Kit Longevité de perto">
-          <span class="kit__halo" aria-hidden="true"></span>
-          <img class="kit__p kit__p--1" src="assets/img/espuma-sm.webp" srcset="assets/img/espuma-sm.webp 111w, assets/img/espuma.webp 223w" sizes="(min-width: 960px) 8vw, 18vw" alt="Espuma calmante 150 ml, Lantana Longevité" width="111" height="480" loading="lazy">
-          <img class="kit__p kit__p--2" src="assets/img/ghkcu-sm.webp" srcset="assets/img/ghkcu-sm.webp 191w, assets/img/ghkcu.webp 382w" sizes="(min-width: 960px) 14vw, 30vw" alt="GHK-Cu repair serum 30 ml, Lantana Longevité" width="191" height="449" loading="lazy">
-          <img class="kit__p kit__p--3" src="assets/img/pdrn-sm.webp" srcset="assets/img/pdrn-sm.webp 207w, assets/img/pdrn.webp 415w" sizes="(min-width: 960px) 14vw, 30vw" alt="PDRN glow serum 30 ml, Lantana Longevité" width="207" height="480" loading="lazy">
-          <span class="stage__hint" aria-hidden="true">Ver de perto</span>
-        </button>
-        <div class="kit__info">
-          <p class="tag tag--light"><span class="dot dot--longe"></span>Lantana Longevité · <span class="offer__num">06</span></p>
-          <h3 class="kit__name" id="kit-nome">Kit <em>Longevité</em></h3>
-          <p class="kit__desc">Limpar, reparar e devolver o viço à pele em três passos.</p>
-          <button class="more more--light" type="button" data-zoom="kit-longevite" data-track="produto" data-item="kit-longevite" data-origem="saiba-mais">Saiba mais sobre o kit</button>
-          <ul class="kit__items" aria-label="O que vem no kit">
-            <li><b>Espuma Calmante</b><span>limpeza suave · 150 ml</span></li>
-            <li><b>GHK-Cu</b><span>sérum reparador · 30 ml</span></li>
-            <li><b>PDRN</b><span>sérum de viço e brilho · 30 ml</span></li>
-          </ul>
-          <div class="deal deal--xl"><p class="deal__de">de <s>R$&nbsp;337,00</s></p><p class="price price--xl" data-por="kit-longevite" aria-label="por R$ 279,90"><span class="price__por">por</span><span class="price__cur">R$</span><span class="price__int">279</span><span class="price__cents">,90</span></p></div>
-          <a class="btn btn--white btn--lg" data-produto="kit-longevite" data-track="compra" data-item="kit-longevite" data-origem="vitrine" href="https://api.whatsapp.com/send?phone=5531992250059">Comprar o kit <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- ================= 03 · FRETE ================= -->
-  <section class="ship" id="frete" aria-labelledby="frete-title">
-    <h2 class="sr-only" id="frete-title">Condições de entrega</h2>
-
-    <div class="ship__in">
-      <div class="ship__br" data-reveal>
-        <p class="kicker kicker--light"><span class="dot dot--white"></span>Entrega para todo o Brasil</p>
-        <p class="ship__big" aria-label="Frete fixo de R$ 20"><span class="ship__cur">R$</span><span class="ship__num">20</span></p>
-        <p class="ship__line">Frete fixo, <em>seja qual for o seu estado.</em></p>
-        <p class="ship__extra"><b>+15%</b><span>de desconto em <strong>manipulados</strong> nas compras acima de <strong>R$&nbsp;200</strong>.</span></p>
-      </div>
-
-      <svg class="ship__route" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true" data-reveal>
-        <path d="M4 96 C 140 96, 160 20, 300 30 S 470 100, 596 24"/>
-        <circle cx="596" cy="24" r="6"/>
-      </svg>
-
-      <div class="ship__mg" data-reveal>
-        <p class="ship__state" aria-hidden="true">MG</p>
-        <p class="kicker"><span class="dot dot--manip"></span>Minas Gerais</p>
-        <p class="ship__free">Frete grátis</p>
-        <p class="ship__cond" id="frete-mg-cond">em compras acima de <b>R$&nbsp;600,00</b>.</p>
-      </div>
-    </div>
-
-    <div class="ship__ticker" aria-hidden="true">
-      <div class="ship__track">
-        <span>AC</span><span>AL</span><span>AP</span><span>AM</span><span>BA</span><span>CE</span><span>DF</span><span>ES</span><span>GO</span><span>MA</span><span>MT</span><span>MS</span><span class="is-mg">MG</span><span>PA</span><span>PB</span><span>PR</span><span>PE</span><span>PI</span><span>RJ</span><span>RN</span><span>RS</span><span>RO</span><span>RR</span><span>SC</span><span>SP</span><span>SE</span><span>TO</span>
-        <span>AC</span><span>AL</span><span>AP</span><span>AM</span><span>BA</span><span>CE</span><span>DF</span><span>ES</span><span>GO</span><span>MA</span><span>MT</span><span>MS</span><span class="is-mg">MG</span><span>PA</span><span>PB</span><span>PR</span><span>PE</span><span>PI</span><span>RJ</span><span>RN</span><span>RS</span><span>RO</span><span>RR</span><span>SC</span><span>SP</span><span>SE</span><span>TO</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= 04 · ÍNDICE / FECHAMENTO ================= -->
-  <section class="close" id="fale" aria-labelledby="fale-title">
-    <div class="close__in">
-      <div class="close__copy">
-        <p class="kicker" data-reveal><span class="dot dot--manip"></span>Resumo das ofertas de dezembro</p>
-        <h2 class="close__title" id="fale-title" data-reveal>Escolheu o seu?<br><em>A gente te ajuda.</em></h2>
-        <p class="close__lead" data-reveal>Toque em “Comprar” no produto que você quer, ou fale com a equipe Lantana pelo WhatsApp para tirar dúvidas e montar o seu pedido.</p>
-        <a class="btn btn--wa btn--lg" data-wa="geral" data-track="cta" data-item="fechamento-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059" data-reveal><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg>Comprar pelo WhatsApp</a>
-        <p class="trust" data-reveal><svg class="trust__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 4.8 3.4 9 8 10 4.6-1 8-5.2 8-10v-6l-8-3Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8"/></svg><span>Sistema de gestão da qualidade certificado conforme a norma <b>ISO 9001</b>, pelo organismo TÜV NORD Brasil.</span></p>
-      </div>
-
-      <ul class="index" data-reveal aria-label="Resumo das ofertas">
-        <li>
-          <img class="index__img" src="assets/img/okralin-sm.webp" alt="" width="242" height="436" loading="lazy">
-          <p class="index__name">Okralin <small>600 mg · 30 cápsulas</small></p>
-          <p class="index__price"><s>R$&nbsp;126,90</s> <b data-por-txt="okralin">R$&nbsp;98,90</b></p>
-          <a class="index__buy" data-produto="okralin" data-track="compra" data-item="okralin" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Okralin">Comprar</a>
-        </li>
-        <li>
-          <img class="index__img" src="assets/img/santenergy-15-sm.webp" alt="" width="498" height="307" loading="lazy">
-          <p class="index__name">Santenergy <small>15 sachês</small></p>
-          <p class="index__price"><s>R$&nbsp;181,90</s> <b data-por-txt="santenergy-15">R$&nbsp;149,90</b></p>
-          <a class="index__buy" data-produto="santenergy-15" data-track="compra" data-item="santenergy-15" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Santenergy 15 unidades">Comprar</a>
-        </li>
-        <li>
-          <img class="index__img" src="assets/img/pool-enzimas-sm.webp" alt="" width="244" height="436" loading="lazy">
-          <p class="index__name">Pool de Enzimas <small>30 unidades</small></p>
-          <p class="index__price"><s>R$&nbsp;124,90</s> <b data-por-txt="pool-enzimas">R$&nbsp;99,90</b></p>
-          <a class="index__buy" data-produto="pool-enzimas" data-track="compra" data-item="pool-enzimas" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Pool de Enzimas">Comprar</a>
-        </li>
-        <li>
-          <img class="index__img" src="assets/img/shot-detox-sm.webp" alt="" width="341" height="447" loading="lazy">
-          <p class="index__name">Shot Detox <small>Green Lanfit</small></p>
-          <p class="index__price"><s>R$&nbsp;149,90</s> <b data-por-txt="shot-detox">R$&nbsp;119,90</b></p>
-          <a class="index__buy" data-produto="shot-detox" data-track="compra" data-item="shot-detox" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Shot Detox">Comprar</a>
-        </li>
-        <li>
-          <img class="index__img" src="assets/img/perfect-beauty-sm.webp" alt="" width="236" height="412" loading="lazy">
-          <p class="index__name">Perfect Beauty Gummy <small>Hialuronic · frutas vermelhas</small></p>
-          <p class="index__price"><s>R$&nbsp;155,00</s> <b data-por-txt="perfect-beauty">R$&nbsp;129,90</b></p>
-          <a class="index__buy" data-produto="perfect-beauty" data-track="compra" data-item="perfect-beauty" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Perfect Beauty Gummy Hialuronic">Comprar</a>
-        </li>
-        <li>
-          <span class="index__img index__kit" aria-hidden="true">
-            <img src="assets/img/espuma-sm.webp" alt="" width="111" height="480" loading="lazy">
-            <img src="assets/img/ghkcu-sm.webp" alt="" width="191" height="449" loading="lazy">
-            <img src="assets/img/pdrn-sm.webp" alt="" width="207" height="480" loading="lazy">
-          </span>
-          <p class="index__name">Kit Longevité <small>Espuma + GHK-Cu + PDRN</small></p>
-          <p class="index__price"><s>R$&nbsp;337,00</s> <b data-por-txt="kit-longevite">R$&nbsp;279,90</b></p>
-          <a class="index__buy" data-produto="kit-longevite" data-track="compra" data-item="kit-longevite" data-origem="resumo" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar Kit Longevité">Comprar</a>
-        </li>
-      </ul>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <div class="footer__in">
-    <div class="footer__top">
-      <img class="footer__logo" src="assets/img/logo-lantana-claro.png" alt="Lantana Saúde Personalizada" width="720" height="238" loading="lazy">
-      <nav class="footer__links" aria-label="Lantana nas redes">
-        <a data-link="site" data-track="cta" data-item="rodape-site" href="https://www.farmacialantana.com.br" target="_blank" rel="noopener noreferrer">farmacialantana.com.br</a>
-        <a data-link="instagram" data-track="cta" data-item="rodape-instagram" href="https://www.instagram.com/farmacialantana/" target="_blank" rel="noopener noreferrer">@farmacialantana</a>
-      </nav>
-    </div>
-
-    <div class="footer__cols">
-      <section class="footer__col" aria-labelledby="ft-unidades">
-        <h2 class="footer__h" id="ft-unidades">Unidades</h2>
-        <address>
-          <b>Unidade Domingos Vieira</b>
-          R. Domingos Vieira, 319, loja 01, Santa Efigênia<br>CEP 30150-240 · Belo Horizonte, MG<br>
-          Seg. a sex. das 8h às 18h<br>
-          <small>AFE: 1.35252.3 · Alvará Sanitário: 2025094935</small>
-        </address>
-        <address>
-          <b>Unidade Av. Amazonas</b>
-          Av. Amazonas, 467, 3º andar, Centro<br>CEP 30180-001 · Belo Horizonte, MG<br>
-          Seg. a sex. das 9h às 18h
-        </address>
-        <p class="footer__small">O horário de atendimento nas lojas pode ser alterado em feriados e datas comemorativas.</p>
-      </section>
-
-      <section class="footer__col" aria-labelledby="ft-atendimento">
-        <h2 class="footer__h" id="ft-atendimento">Atendimento</h2>
-        <p>Fixo: <a href="tel:+553132414628" data-track="cta" data-item="rodape-telefone">(31) 3241-4628</a></p>
-        <p>Manipule sua fórmula (WhatsApp): <a data-wa="geral" data-track="cta" data-item="rodape-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059">(31) 99225-0059</a></p>
-        <p class="footer__iso"><svg class="trust__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 4.8 3.4 9 8 10 4.6-1 8-5.2 8-10v-6l-8-3Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8"/></svg><span>Gestão da qualidade certificada <b>ISO 9001</b> · TÜV NORD Brasil</span></p>
-      </section>
-
-      <section class="footer__col" aria-labelledby="ft-legal">
-        <h2 class="footer__h" id="ft-legal">Lantana Ltda</h2>
-        <p>CNPJ: 03.915.693/0003-00</p>
-        <p>AFE: 7.21471.6 · Alvará Sanitário: 2025069502</p>
-        <p>Farmacêutica Responsável: Andrea Kamizaki Lima · CRF 12.045</p>
-      </section>
-    </div>
-
-    <p class="footer__note">Ofertas do especial de dezembro para compras pelo WhatsApp da Lantana. Imagens meramente ilustrativas.</p>
+<section class="vitrine" id="ofertas" data-bolhas="10">
+ <div class="luz" aria-hidden="true"></div>
+ <div class="wrap">
+  <div class="tit">
+   <h2>As seis ofertas do verão</h2>
+   <p>Preço especial em janeiro, em até 6x sem juros no cartão ou no Pix.</p>
   </div>
+  <div class="grade" id="grade"></div>
+ </div>
+</section>
+
+<section class="kamy" data-bolhas="14" data-peixes="2">
+ <div class="wrap">
+  <figure>
+   <img src="assets/img/kamy-em-pe.webp" alt="Dra. Kamy em 3D de pé na areia, de maiô, canga e chapéu, com um coco na mão" width="900" height="1575" loading="lazy">
+  </figure>
+  <div>
+   <h2>O checklist de verão da Dra. Kamy</h2>
+   <p>Ela já separou quase tudo para curtir janeiro. Só falta um item, e esse é com você.</p>
+   <ul class="lista">
+    <li class="ok"><span class="ck"></span>Protetor solar na bolsa</li>
+    <li class="ok"><span class="ck"></span>Garrafinha de água sempre por perto</li>
+    <li class="ok"><span class="ck"></span>Chapéu e óculos</li>
+    <li class="ultimo" id="ultimo"><span class="ck"></span>Escolher minhas ofertas <button class="btn" id="marcar" type="button">Marcar</button></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="fundo" data-bolhas="16" data-peixes="2">
+ <div class="wrap">
+  <div class="duvida">
+   <img class="mergulho" src="assets/img/kamy-mergulho.webp" alt="Dra. Kamy em 3D mergulhando no fundo do mar, acenando, entre corais e peixes" width="900" height="1600" loading="lazy">
+   <div class="conversa">
+    <h2>Ficou em dúvida?</h2>
+    <p>Nossa equipe conversa com você e ajuda a encontrar o que faz sentido para a sua rotina.</p>
+    <div class="chat" id="chat">
+     <div class="chattopo"><img src="assets/img/kamy-rosto-mergulho.webp" alt="" width="160" height="160"><div><b>Equipe Lantana</b><span>online agora</span></div></div>
+     <div class="msgs">
+      <p class="msg m1">Oi! Tudo bem por aí?</p>
+      <p class="msg m2">Quer ajuda para escolher a sua oferta de janeiro? É só me chamar.</p>
+      <div class="digita" aria-hidden="true"><i></i><i></i><i></i></div>
+     </div>
+     <a class="escreve zapl" href="#"><span>Conversar no WhatsApp</span><b aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></b></a>
+    </div>
+   </div>
+  </div>
+  <div class="faq">
+   <h2>Perguntas frequentes</h2>
+   <div class="bolhasfaq">
+    <article><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Até quando valem as ofertas?</h3><p>Até <span class="val"></span> ou enquanto durarem os estoques.</p></article>
+    <article><span class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg></span><h3>Como posso pagar?</h3><p>No Pix ou no cartão, em até 6x sem juros.</p></article>
+    <article><span class="ico"><svg viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><h3>Como funciona a entrega?</h3><p id="frete"></p></article>
+    <article><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h6"/></svg></span><h3>Posso usar mais de um produto ao mesmo tempo?</h3><p>Fale antes com um farmacêutico, médico ou nutricionista, principalmente se você usa medicamentos ou tem alguma condição de saúde.</p></article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="final" data-bolhas="20" data-peixes="1">
+ <div class="wrap">
+  <h2>O verão já começou. E o seu ritmo?</h2>
+  <p>Aproveite os preços de janeiro até <span class="val"></span>.</p>
+  <a class="btn claro" href="#ofertas">Escolher minhas ofertas</a>
+ </div>
+ <div class="leito" aria-hidden="true">
+  <div class="brilhob"></div>
+  <svg class="alga" style="left:14%;height:150px" viewBox="0 0 40 150"><path d="M20 150 C5 120 35 100 18 70 S30 25 20 0" stroke="#2f9e6a" stroke-width="9" fill="none" stroke-linecap="round"/></svg>
+  <svg class="alga" style="left:20%;height:110px;animation-delay:-1.5s" viewBox="0 0 40 150"><path d="M20 150 C5 120 35 100 18 70 S30 25 20 0" stroke="#4cc08a" stroke-width="9" fill="none" stroke-linecap="round"/></svg>
+  <svg class="alga" style="right:16%;height:170px;animation-delay:-.8s" viewBox="0 0 40 150"><path d="M20 150 C5 120 35 100 18 70 S30 25 20 0" stroke="#2f9e6a" stroke-width="9" fill="none" stroke-linecap="round"/></svg>
+  <svg class="alga" style="right:23%;height:100px;animation-delay:-2.4s" viewBox="0 0 40 150"><path d="M20 150 C5 120 35 100 18 70 S30 25 20 0" stroke="#ff8f70" stroke-width="9" fill="none" stroke-linecap="round"/></svg>
+  <svg class="bau" viewBox="0 0 280 180" overflow="visible">
+   <ellipse cx="140" cy="172" rx="132" ry="9" fill="#0003"/>
+   <!-- tampa aberta, atrás -->
+   <g class="tampa">
+    <path d="M60 100 L50 44 Q120 0 205 30 L220 100Z" fill="#a06a35"/>
+    <path d="M72 100 L63 40 h12 L84 100Z M190 100 L186 26 h12 L202 100Z" fill="#d9a441"/>
+    <path d="M60 100 L50 44 Q120 0 205 30 L220 100Z" fill="none" stroke="#6e4520" stroke-width="3"/>
+   </g>
+   <!-- tesouro -->
+   <g>
+    <path d="M112 84 L116 58 L127 72 L137 52 L147 72 L158 58 L162 84Z" fill="#ffd970" stroke="#d9a441" stroke-width="2"/>
+    <circle cx="137" cy="74" r="4.5" fill="#e0457b"/><circle cx="122" cy="78" r="3" fill="#2b9ad7"/><circle cx="152" cy="78" r="3" fill="#2f9e6a"/>
+    <g fill="#ffc94a" stroke="#d9a441" stroke-width="2"><circle cx="78" cy="96" r="12"/><circle cx="98" cy="88" r="12"/><circle cx="118" cy="92" r="12"/><circle cx="160" cy="92" r="12"/><circle cx="180" cy="88" r="12"/><circle cx="200" cy="96" r="12"/><circle cx="140" cy="96" r="12"/><circle cx="90" cy="76" r="10"/><circle cx="188" cy="74" r="10"/></g>
+    <path d="M84 70 l8 -10 l8 10 l-8 12z" fill="#2f9e6a" stroke="#fff" stroke-width="1.5"/>
+    <path d="M176 64 l7 -9 l7 9 l-7 11z" fill="#e0457b" stroke="#fff" stroke-width="1.5"/>
+    <path d="M200 80 l6 -8 l6 8 l-6 9z" fill="#2b9ad7" stroke="#fff" stroke-width="1.5"/>
+   </g>
+   <!-- caixa -->
+   <rect x="60" y="98" width="160" height="72" rx="8" fill="#8a5a2b"/>
+   <rect x="60" y="98" width="160" height="14" fill="#6e4520"/>
+   <rect x="74" y="98" width="12" height="72" fill="#d9a441"/><rect x="194" y="98" width="12" height="72" fill="#d9a441"/>
+   <rect x="130" y="110" width="20" height="24" rx="4" fill="#ffc94a"/><circle cx="140" cy="120" r="3" fill="#6e4520"/>
+   <!-- colar de pérolas pendurado -->
+   <g fill="#fff8ee" stroke="#e8dcc8"><circle cx="96" cy="100" r="4"/><circle cx="99" cy="108" r="4"/><circle cx="104" cy="115" r="4"/><circle cx="111" cy="120" r="4"/><circle cx="119" cy="122" r="4"/><circle cx="127" cy="120" r="4"/></g>
+   <!-- moedas caídas na areia -->
+   <g fill="#ffc94a" stroke="#d9a441" stroke-width="2"><ellipse cx="34" cy="168" rx="11" ry="5"/><ellipse cx="36" cy="162" rx="11" ry="5"/><ellipse cx="52" cy="172" rx="10" ry="4.5"/><ellipse cx="236" cy="170" rx="11" ry="5"/><ellipse cx="252" cy="166" rx="10" ry="4.5"/><circle cx="238" cy="152" r="9"/></g>
+   <path d="M18 160 l6 -8 l6 8 l-6 9z" fill="#e0457b" stroke="#fff" stroke-width="1.5"/>
+   <!-- brilhos -->
+   <g fill="#fff"><path class="pisca" d="M137 30 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3z"/><path class="pisca p2" d="M70 62 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2z"/><path class="pisca p3" d="M214 56 l2.5 7 l7 2.5 l-7 2.5 l-2.5 7 l-2.5 -7 l-7 -2.5 l7 -2.5z"/><path class="pisca p4" d="M250 140 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2z"/></g>
+  </svg>
+  <svg class="areia" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0 50 Q150 10 300 40 T600 35 T900 45 T1200 30 V120 H0Z" fill="#e9d6ae"/><path d="M0 75 Q200 50 400 70 T800 65 T1200 60 V120 H0Z" fill="#dcc292" opacity=".5"/></svg>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="rtopo">
+   <img src="assets/img/logo-lantana-escuro.png" alt="Lantana Saúde Personalizada" width="911" height="299" loading="lazy">
+   <nav><a href="https://farmacialantana.com.br">farmacialantana.com.br</a><a href="https://www.instagram.com/farmacialantana/">@farmacialantana</a></nav>
+  </div>
+  <div class="rcols">
+   <div>
+    <h4>Unidades</h4>
+    <p><b>Unidade Domingos Vieira</b><br>R. Domingos Vieira, 319, loja 01, Santa Efigênia<br>CEP 30150-240 · Belo Horizonte, MG<br>Seg. a sex. das 8h às 18h<br><small>AFE: 1.35252.3 · Alvará Sanitário: 2025094935</small></p>
+    <p><b>Unidade Av. Amazonas</b><br>Av. Amazonas, 467, 3º andar, Centro<br>CEP 30180-001 · Belo Horizonte, MG<br>Seg. a sex. das 9h às 18h</p>
+    <p><small>O horário de atendimento nas lojas pode ser alterado em feriados e datas comemorativas.</small></p>
+   </div>
+   <div>
+    <h4>Atendimento</h4>
+    <p>Fixo: <b>(31) 3241-4628</b></p>
+    <p>Manipule sua fórmula (WhatsApp): <a class="zapl" href="#"><b>(31) 99225-0059</b></a></p>
+    <p class="iso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Gestão da qualidade certificada <b>ISO 9001</b> · TÜV NORD Brasil</span></p>
+   </div>
+   <div>
+    <h4>Lantana Ltda</h4>
+    <p>CNPJ: 03.915.693/0003-00</p>
+    <p>AFE: 7.21471.6 · Alvará Sanitário: 2025069502</p>
+    <p>Farmacêutica Responsável: Andrea Kamizaki Lima · CRF 12.045</p>
+   </div>
+  </div>
+  <p class="legal">Os suplementos desta página não são medicamentos, são destinados a adultos e não substituem uma alimentação equilibrada. Gestantes, lactantes e crianças não devem consumi-los. Se você tem alguma condição de saúde ou usa medicamentos, consulte um profissional antes do uso. Leia o rótulo. Preços válidos até <span class="val"></span> ou enquanto durarem os estoques. Imagens ilustrativas. Farmacêutico(a) responsável: <span id="rt"></span>.</p>
+ </div>
 </footer>
 
-<!-- Barra fixa de compra no celular -->
-<div class="dock" id="dock">
-  
-  <a class="btn btn--line-dark btn--sm" href="#ofertas" data-track="cta" data-item="dock-ver-ofertas">Ofertas</a>
-  <a class="btn btn--wa btn--sm" data-wa="geral" data-track="cta" data-item="dock-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059"><svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg>Comprar pelo WhatsApp</a>
-</div>
-
-<!-- Botão flutuante de WhatsApp (computador/tablet; no celular a barra fixa já cumpre esse papel) -->
-<a class="wa-float" data-wa="geral" data-track="cta" data-item="flutuante-whatsapp" href="https://api.whatsapp.com/send?phone=5531992250059" aria-label="Comprar pelo WhatsApp">
-  <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg>
-  <span class="wa-float__txt">Comprar pelo WhatsApp</span>
+<a class="garrafa zapl" id="garrafa" href="#" aria-label="Mande uma mensagem no WhatsApp">
+ <span>Mande sua mensagem pra gente</span>
+ <svg viewBox="0 0 64 110" aria-hidden="true">
+  <rect x="25" y="2" width="14" height="12" rx="3" fill="#b7834a"/>
+  <path d="M24 14h16v14c0 4 12 10 12 24v46a10 10 0 0 1-10 10H22a10 10 0 0 1-10-10V52c0-14 12-20 12-24z" fill="#7fd3d8" fill-opacity=".55" stroke="#fff" stroke-width="2.5"/>
+  <path d="M18 56c0-8 6-12 9-14" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8"/>
+  <rect x="17" y="56" width="30" height="38" rx="3" fill="#fbf5ea" transform="rotate(-8 32 75)"/>
+  <circle cx="32" cy="75" r="12.5" fill="#25d366"/>
+  <path transform="translate(22.4 65.4) scale(.8)" fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+  <path d="M8 104q12-6 24 0t24 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".9"/>
+ </svg>
 </a>
 
-<!-- Ver de perto -->
-<dialog class="zoom" id="zoom" aria-labelledby="zoom-nome">
-  <div class="zoom__in">
-    <button class="zoom__close" type="button" data-close aria-label="Fechar"><span></span></button>
-    <figure class="zoom__media" id="zoom-media"></figure>
-    <div class="zoom__info">
-      <p class="tag" id="zoom-linha"></p>
-      <h3 class="zoom__name" id="zoom-nome"></h3>
-      <p class="offer__spec" id="zoom-spec"></p>
-      <div class="zoom__detalhe" id="zoom-detalhe"></div>
-      <ul class="zoom__destaques" id="zoom-destaques"></ul>
-      <div class="deal">
-        <p class="deal__de" id="zoom-de"></p>
-        <p class="price" id="zoom-preco"></p>
-      </div>
-      <a class="btn btn--teal btn--lg" id="zoom-comprar" data-track="compra" data-origem="detalhe" href="#">Comprar <svg class="btn__arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
-      <p class="zoom__ajuda">Dúvidas sobre o uso? <a data-wa="geral" data-track="cta" data-item="zoom-duvidas" href="https://api.whatsapp.com/send?phone=5531992250059">Fale com a nossa farmacêutica</a>.</p>
-    </div>
-  </div>
-</dialog>
+<script>
+{
+/* ===== CONFIGURAÇÃO: tudo o que muda fica aqui ===== */
+const CONFIG = {
+  validade: '31/01',
+  whatsapp: '5531992250059',
+  frete: 'O valor do frete e o prazo de entrega aparecem no carrinho, de acordo com o seu CEP.', // CONFIRMAR condições por região
+  rt: 'Andrea Kamizaki Lima, CRF-MG 12.045',
+  cactinLiberado: true                     // false = troca o Cactin pelo Kit Janeiro Leve
+};
 
-<script src="js/config.js?v=2"></script>
-<script src="js/track.js?v=2" defer></script>
-<script src="js/main.js?v=2" defer></script>
+const PRODUTOS = [
+ {id:'detox', nome:'Shot Detox Green Lanfit', pct:'40%', cor:'#d6f1c9', img:'prod-detox.webp',
+  chamada:'O verde do seu dia, com gosto de verão',
+  texto:'Espirulina, clorela e gengibre em um shot sabor abacaxi com hortelã. É só misturar uma medida e tomar.',
+  det:'150 g | 30 doses', de:149.90, por:89.90, botao:'Quero o Detox Green', link:'#'},
+ {id:'matinal', nome:'Lanfit Shot Matinal', pct:'25%', cor:'#ffe7a8', img:'prod-matinal.webp',
+  chamada:'Comece a manhã cuidando de você',
+  texto:'Cúrcuma, glutamina, coenzima Q10, zinco, selênio e fibras em um só preparo. Um jeito prático de retomar a rotina depois das festas.',
+  det:'420 g | 30 doses', de:119.90, por:89.90, botao:'Quero o Shot Matinal', link:'#'},
+ {id:'impulso', nome:'Shot Pré-Treino Impulso', pct:'26%', cor:'#ffd3d6', img:'prod-pretreino.webp',
+  chamada:'Seu treino de verão pede Impulso',
+  texto:'Cafeína, beta-alanina, taurina e arginina no sabor Pink Lemonade. Misture em 250 ml de líquido e tome antes do treino.',
+  det:'300 g | 30 doses', aviso:'Contém cafeína. Não recomendado para pessoas sensíveis à substância.',
+  de:149.90, por:109.90, botao:'Quero o Impulso', link:'#'},
+ {id:'creatina', nome:'Creatina Gummy Maçã Verde', pct:'28%', novo:true, cor:'#e3f5b8', img:'prod-creatina.webp',
+  chamada:'Sua creatina agora em maçã verde',
+  texto:'São 3 g de creatina por goma, sem açúcar e sem precisar de coqueteleira. Vai na bolsa, na mala e na mochila do treino.',
+  det:'240 g | 30 porções', de:139.90, por:99.90, botao:'Quero a Creatina Gummy', link:'#'},
+ {id:'beauty', nome:'Beauty Gummy Hyaluronic Abacaxi', pct:'29%', novo:true, cor:'#fff0b3', img:'prod-beauty.webp',
+  chamada:'Colágeno com sabor de verão',
+  texto:'Cada goma tem 2,5 g de colágeno VERISOL®, 100 mg de ácido hialurônico, biotina e zinco, que contribuem para a manutenção da pele e do cabelo. Uma por dia, sem açúcar.',
+  det:'210 g | 30 porções', de:155.00, por:109.90, botao:'Quero a Beauty Gummy', link:'#'},
+ {id:'cactin', nome:'Cactin® 500 mg', pct:'15%', cor:'#ffd9ea', img:'prod-cactin.webp',
+  chamada:'Do fruto do cacto para a sua rotina',
+  texto:'Cápsulas com Cactin®, ativo obtido do fruto da <i>Opuntia ficus-indica</i>. Converse com nossos farmacêuticos para saber se ele é indicado para você.',
+  det:'60 doses', aviso:'Não recomendado para gestantes, lactantes e crianças. Menores de 18 anos, somente com orientação médica.',
+  de:137.80, por:116.90, botao:'Falar com a equipe farmacêutica', zap:true}
+];
+
+const KIT = {id:'kit', nome:'Kit Janeiro Leve', pct:'38%', cor:'#c9eef0', kit:true,
+  chamada:'Dois shots para o seu verão',
+  texto:'O sabor de abacaxi com hortelã do Detox Green e a praticidade do Shot Matinal, juntos por um preço especial.',
+  det:'Shot Detox Green + Shot Matinal', de:269.80, por:164.90, botao:'Quero o kit', link:'#'};
+
+/* ===== daqui para baixo não precisa mexer ===== */
+const zapUrl = t => 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(t);
+const brl = v => v.toFixed(2).replace('.', ',');
+const lista = CONFIG.cactinLiberado ? PRODUTOS : PRODUTOS.map(p => p.id === 'cactin' ? KIT : p);
+const raios = n => Array.from({length: n}, (_, i) => `<rect x="96" y="6" width="8" height="26" rx="4" transform="rotate(${i * 360 / n} 100 100)"/>`).join('');
+
+const seloSol = p => `<div class="pct">
+  <svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#ffc94a">${raios(12)}</g><circle cx="100" cy="100" r="62" fill="#ff6a4d"/><circle cx="100" cy="100" r="62" fill="none" stroke="#ffc94a" stroke-width="6"/></svg>
+  <span>${p.pct}<small>OFF</small></span></div>`;
+
+const palco = (p, i) => {
+  const arte = p.kit
+    ? `<div class="kitfotos"><img src="assets/img/prod-detox.webp" alt="" style="height:190px;margin-right:-34px"><img src="assets/img/prod-matinal.webp" alt="" style="height:230px"></div>`
+    : `<img src="assets/img/${p.img}" alt="${p.nome}" loading="lazy">`;
+  return `<div class="palco" style="--c:${p.cor};--d:${-i * .7}s">
+    ${p.novo ? '<span class="novo">Novo sabor</span>' : ''}
+    ${seloSol(p)}${arte}<span class="sombra"></span></div>`;
+};
+
+document.getElementById('grade').innerHTML = lista.map((p, i) => `
+ <article class="card">
+  ${palco(p, i)}
+  <div class="info">
+   <span class="nome">${p.nome}</span>
+   <h3>${p.chamada}</h3>
+   <p>${p.texto}</p>
+   <span class="det">${p.det}</span>
+   ${p.aviso ? `<p class="aviso">${p.aviso}</p>` : ''}
+   <div class="preco">
+    <div class="de">De <s>R$ ${brl(p.de)}</s> por</div>
+    <div class="por"><span>R$ </span>${brl(p.por)}</div>
+    <div class="parc">ou 6x de R$ ${brl(Math.floor(p.por / 6 * 100) / 100)} sem juros</div>
+    <a class="btn${p.zap ? ' mar' : ''}" href="${p.zap ? zapUrl('Olá! Quero saber se o Cactin® é indicado para mim.') : p.link}">${p.botao}</a>
+   </div>
+  </div>
+ </article>`).join('');
+
+document.querySelectorAll('.val').forEach(e => e.textContent = CONFIG.validade);
+document.getElementById('frete').textContent = CONFIG.frete;
+document.getElementById('rt').textContent = CONFIG.rt;
+document.querySelectorAll('.zapl').forEach(a => a.href = zapUrl('Olá! Vi as ofertas de janeiro e quero ajuda para escolher.'));
+
+const frases = ['Ofertas de janeiro', 'Até 40% OFF', 'Em até 6x sem juros', 'Pagamento no Pix ou no cartão', 'Dois sabores novos', 'Válido até ' + CONFIG.validade];
+document.getElementById('faixa').innerHTML = [...frases, ...frases, ...frases, ...frases].map(f => `<span>${f}</span>`).join('');
+document.getElementById('raios').innerHTML = raios(12);
+
+/* o mar: bolhas e peixes em cada camada */
+const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* espécies (todas desenhadas olhando para a esquerda) */
+const olho = (x, y, r = 4) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x - r * .3}" cy="${y}" r="${r * .55}" fill="#0d3b40"/>`;
+const ESPECIES = [
+ // peixe-palhaço
+ [80, 50, `<path d="M60 25 L78 10 Q74 25 78 40Z" fill="#ff7a1a" stroke="#1d1d1d" stroke-width="1.5"/><path d="M30 8 Q42 -2 52 10" fill="#ff7a1a" stroke="#1d1d1d" stroke-width="1.5"/><ellipse cx="34" cy="25" rx="28" ry="16" fill="#ff7a1a"/><path d="M18 11 Q14 25 18 39 L24 40 Q19 25 24 10Z M38 9 Q33 25 38 41 L46 40 Q41 25 46 10Z M58 15 Q55 25 58 35 L62 32 Q60 25 62 18Z" fill="#fff" stroke="#1d1d1d" stroke-width="1.5"/>${olho(12, 21)}<path d="M8 30 Q12 32 15 30" stroke="#1d1d1d" stroke-width="1.5" fill="none"/>`],
+ // cirurgião-azul
+ [80, 50, `<path d="M60 25 L79 10 V40Z" fill="#ffd23f"/><ellipse cx="34" cy="25" rx="29" ry="18" fill="#2b5bd7"/><path d="M14 18 Q34 6 56 20 Q44 18 40 26 Q30 34 20 28 Q30 26 32 20 Q24 16 14 18Z" fill="#14205e"/><path d="M24 7 Q40 2 54 12" stroke="#14205e" stroke-width="4" fill="none" stroke-linecap="round"/>${olho(13, 21)}`],
+ // peixe-anjo
+ [70, 70, `<path d="M48 35 L66 24 V46Z" fill="#ffd23f"/><path d="M8 35 Q22 12 40 4 Q34 20 50 35 Q34 50 40 66 Q22 58 8 35Z" fill="#ffd23f"/><path d="M40 4 L46 -2 M40 66 L46 72" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/><path d="M22 16 Q18 35 22 54 M32 9 Q27 35 32 61" stroke="#1d1d1d" stroke-width="5" fill="none"/>${olho(14, 31, 3.5)}`],
+ // baiacu
+ [70, 56, `<path d="M52 28 L68 18 V38Z" fill="#e8a93a"/><g stroke="#c98a22" stroke-width="2.5" stroke-linecap="round"><path d="M28 6 V1 M40 8 L43 3 M16 9 L13 4 M50 16 L55 13 M28 50 V55 M40 48 L43 53 M16 47 L13 52"/></g><circle cx="30" cy="28" r="22" fill="#f2c14e"/><path d="M12 34 Q30 52 48 34 Q30 44 12 34Z" fill="#fff3cf"/><circle cx="26" cy="20" r="2" fill="#c98a22"/><circle cx="36" cy="16" r="2" fill="#c98a22"/><circle cx="40" cy="26" r="2" fill="#c98a22"/>${olho(17, 24, 6)}<circle cx="10" cy="32" r="2.5" fill="#d35b3a"/>`],
+ // peixe-borboleta
+ [76, 56, `<path d="M56 28 L74 18 V38Z" fill="#ffd23f"/><ellipse cx="34" cy="28" rx="25" ry="22" fill="#ffd23f"/><path d="M18 8 Q14 28 18 48" stroke="#1d1d1d" stroke-width="6" fill="none"/><circle cx="46" cy="22" r="5" fill="#1d1d1d"/><circle cx="46" cy="22" r="7" fill="none" stroke="#fff" stroke-width="2"/><path d="M8 30 L2 31" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>${olho(16, 25, 3.5)}`]
+];
+const peixe = (n, w) => { const [vw, vh, d] = ESPECIES[n % ESPECIES.length]; return `<svg width="${w}" height="${w * vh / vw}" viewBox="0 0 ${vw} ${vh}" overflow="visible">${d}</svg>`; };
+let nPeixe = 0;
+let semente = 7;
+const rnd = () => (semente = (semente * 9301 + 49297) % 233280) / 233280;
+if (!calmo) document.querySelectorAll('[data-bolhas]').forEach((s, k) => {
+  const b = document.createElement('div');
+  b.className = 'bolhas';
+  b.innerHTML = Array.from({length: +s.dataset.bolhas}, () => {
+    const t = 6 + rnd() * 22;
+    return `<i style="left:${rnd() * 100}%;width:${t}px;height:${t}px;animation-duration:${8 + rnd() * 10}s;animation-delay:${-rnd() * 18}s"></i>`;
+  }).join('');
+  s.prepend(b);
+  for (let j = 0; j < (+s.dataset.peixes || 0); j++) {
+    const f = document.createElement('div');
+    const volta = (j + k) % 2;
+    f.className = 'peixe' + (volta ? ' volta' : '');
+    f.style.top = (12 + rnd() * 70) + '%';
+    f.style.animationDuration = (18 + rnd() * 14) + 's';
+    f.style.animationDelay = (-rnd() * 20) + 's';
+    f.innerHTML = `<div style="transform:scaleX(${volta ? 1 : -1})">${peixe(nPeixe++, 50 + rnd() * 26)}</div>`;
+    s.prepend(f);
+  }
+});
+
+/* medidor de profundidade */
+const prof = document.getElementById('prof'), nivel = document.getElementById('nivel'), metros = document.getElementById('metros');
+const hero = document.querySelector('.hero');
+let pedido = false;
+const mede = () => {
+  pedido = false;
+  const ini = hero.offsetTop + hero.offsetHeight * .6;
+  const fim = document.documentElement.scrollHeight - innerHeight;
+  const f = Math.min(1, Math.max(0, (scrollY - ini) / Math.max(1, fim - ini)));
+  prof.classList.toggle('na-praia', scrollY < ini);
+  nivel.style.height = (f * 100) + '%';
+  metros.textContent = f >= .98 ? 'Tesouro!' : Math.round(f * 30) + ' m';
+};
+addEventListener('scroll', () => { if (!pedido) { pedido = true; requestAnimationFrame(mede); } }, {passive: true});
+addEventListener('resize', mede);
+mede();
+
+/* garrafa conta o recado de vez em quando */
+const garrafa = document.getElementById('garrafa');
+const recado = () => { garrafa.classList.add('conta'); setTimeout(() => garrafa.classList.remove('conta'), 4000); };
+setTimeout(recado, 3000);
+setInterval(recado, 25000);
+
+/* conversa do bloco de dúvidas chega quando aparece na tela */
+const chat = document.getElementById('chat');
+if (!calmo && 'IntersectionObserver' in window) {
+  chat.classList.add('espera');
+  const obsChat = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { chat.classList.replace('espera', 'ver'); obsChat.disconnect(); }
+  }), {threshold: .4});
+  obsChat.observe(chat);
+}
+
+/* brincadeira: marcar o último item do checklist */
+document.getElementById('marcar').addEventListener('click', e => {
+  const li = document.getElementById('ultimo');
+  li.classList.add('ok');
+  e.target.textContent = 'Ver ofertas';
+  if (!calmo) {
+    const r = e.target.getBoundingClientRect();
+    const cc = ['#ffc94a', '#ff6a4d', '#a2dce1', '#fff', '#149da5'];
+    for (let i = 0; i < 40; i++) {
+      const c = document.createElement('span');
+      c.className = 'confete';
+      c.style.background = cc[i % 5];
+      document.body.appendChild(c);
+      const a = Math.random() * Math.PI * 2, d = 80 + Math.random() * 160;
+      c.animate([
+        {transform: `translate(${r.left + r.width / 2}px,${r.top}px) rotate(0)`},
+        {transform: `translate(${r.left + r.width / 2 + Math.cos(a) * d}px,${r.top + Math.sin(a) * d + 160}px) rotate(${720 * Math.random()}deg)`, opacity: 0}
+      ], {duration: 1100 + Math.random() * 500, easing: 'cubic-bezier(.2,.7,.3,1)'}).onfinish = () => c.remove();
+    }
+  }
+  setTimeout(() => document.getElementById('ofertas').scrollIntoView({behavior: calmo ? 'auto' : 'smooth'}), li.dataset.vez ? 0 : 900);
+  li.dataset.vez = 1;
+});
+}
+</script>
 </body>
 </html>
